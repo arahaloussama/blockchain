@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "solc": "^0.8.30"
+  },
+  "scripts": {
+    "compile": "solcjs --bin --abi --include-path node_modules/ --base-path . Main.sol",
+    "cmp": "solcjs --bin --abi --base-path . FundMe.sol"
+  },
+  "type": "module"
+}
